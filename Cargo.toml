@@ -1,0 +1,9 @@
+[package]
+name = "Roblox_External_Sound_ESP"
+version = "0.1.0"
+edition = "2024"
+authors = ["yeno_why"]
+
+[dependencies]
+pymem = "0.1.1"
+raylib = "6.0.0"
